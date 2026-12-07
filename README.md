@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="boAt Smart Ring Wearable Companion" />
+</div>
+
 # boAt Smart Ring — Wearable Product Design & Companion App UI/UX
 
 [![Wearable Tech](https://img.shields.io/badge/Domain-Wearable_Tech_•_IoT-000000.svg?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/rahaman1721)
