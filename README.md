@@ -69,8 +69,7 @@ A premium, OLED-optimized dark theme mobile companion application and product de
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#UIUXDesigner #WearableUI #MobileAppDesign #Figma #DarkModeUI #IoT #ChennaiJobs #MaduraiJobs #SingaporeJobs #DubaiJobs #SaudiArabiaJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: UIUXDesigner, WearableUI, MobileAppDesign, Figma, DarkModeUI, IoT, ChennaiJobs, MaduraiJobs, SingaporeJobs, DubaiJobs, SaudiArabiaJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
